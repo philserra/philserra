@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://thinkboxstudio.fr"><strong>thinkboxstudio.fr</strong></a> ·
-  <a href="https://thinkboxstudio.fr/projets">Réalisations &amp; Marques</a> ·
+  <a href="https://thinkboxstudio.fr/#realisations">Réalisations &amp; Marques</a> ·
   <a href="https://thinkboxstudio.fr/services">Expertises</a> ·
   <a href="https://thinkboxstudio.fr/sous-traitance">Sous-traitance Agences</a> ·
-  <a href="https://www.linkedin.com/company/89287961/">LinkedIn Studio</a> ·
+  <a href="https://www.linkedin.com/company/thinkboxstudio">LinkedIn Studio</a> ·
   <a href="https://www.linkedin.com/in/philippe-serra-martins/">LinkedIn Fondateur</a> ·
   <a href="mailto:contact@thinkboxstudio.fr">contact@thinkboxstudio.fr</a>
 </p>
@@ -35,10 +35,10 @@ Tous les dépôts de production (clients et marques propres) sont hébergés en 
 | :--- | :--- | :--- | :--- |
 | **[Thinkbox Studio](https://thinkboxstudio.fr)** | Plateforme éditoriale du studio, scènes WebGL &amp; concierge IA **Hélix** (RAG hybride temps réel) | Next.js 16 · TypeScript · Three.js / GLSL · Tailwind v4 · Gemini API | En production |
 | **[Omnia](https://omniasport.app)** | Application mobile Sport-Santé inclusive &amp; suivi d'entraînement adaptatif | Flutter · Dart · BLoC · Next.js 16 · Supabase | En production |
-| **[Résonance](https://resonancemind.app)** | Application mobile de bien-être mental, respiration guidée &amp; audio spatial | React Native · Expo · TypeScript · Node.js | En production |
-| **Tasogare** | Moteur macOS de fonds d'écran cinématiques 5K synchronisés à l'heure et à la météo | Swift · AppKit · Metal / Shaders · Python | En production |
-| **Vespair** | Application macOS native &amp; moteur d'inférence LLM local haute performance sur Apple Silicon | Swift 6 · SwiftUI · MLX Swift | En développement actif |
-| **Vigie** | Plateforme SaaS d'analyse opérationnelle &amp; tableaux de bord financiers haute lisibilité | Next.js · TypeScript · PostgreSQL / PLpgSQL | En production |
+| **[Résonance](https://resonancesante.app)** | Application mobile de bien-être mental, respiration guidée &amp; audio spatial | React Native · Expo · TypeScript · Node.js | En production |
+| **[Tasogare](https://tasogare.app)** | Moteur macOS de fonds d'écran cinématiques 5K synchronisés à l'heure et à la météo | Swift · AppKit · Metal / Shaders · Python | En production |
+| **[Vespair](https://vespair.app)** | Application macOS native d'entretien, optimisation et monitoring système en direct depuis l'encoche | Swift 6 · AppKit &amp; SwiftUI · XPC | En production |
+| **[Parasites Publics](https://parasitespublics.com)** | Observatoire citoyen de l'argent public (Open Data INSEE, DGFiP, Journal Officiel) | Next.js 15 · TypeScript · PostgreSQL | En production |
 
 ---
 
