@@ -38,7 +38,7 @@ Tous les dépôts de production (clients et marques propres) sont hébergés en 
 | **[Résonance](https://resonancesante.app)** | Application mobile de bien-être mental, respiration guidée &amp; audio spatial | React Native · Expo · TypeScript · Node.js | En production |
 | **[Tasogare](https://tasogare.app)** | Moteur macOS de fonds d'écran cinématiques 5K synchronisés à l'heure et à la météo | Swift · AppKit · Metal / Shaders · Python | En production |
 | **[Vespair](https://vespair.app)** | Application macOS native d'entretien, optimisation et monitoring système en direct depuis l'encoche | Swift 6 · AppKit &amp; SwiftUI · XPC | En production |
-| **[Parasites Publics](https://parasitespublics.com)** | Observatoire citoyen de l'argent public (Open Data INSEE, DGFiP, Journal Officiel) | Next.js 15 · TypeScript · PostgreSQL | En production |
+| **[Parasites Publics](https://parasitespublics.com)** | [Observatoire citoyen de l'argent public](https://parasitespublics.com) : [où va l'argent public](https://parasitespublics.com/comprendre/ou-va-l-argent-public), [impôts](https://parasitespublics.com/comprendre/comment-sont-utilises-nos-impots), [dette publique](https://parasitespublics.com/comprendre/dette-publique-france-en-direct), [simulateur fiscal](https://parasitespublics.com/simulateur) &amp; [carte des 34 949 communes](https://parasitespublics.com/carte) (Open Data INSEE, DGFiP, HATVP, Cour des comptes) | Next.js 16 · TypeScript · PostgreSQL 17 | En production |
 
 ---
 
